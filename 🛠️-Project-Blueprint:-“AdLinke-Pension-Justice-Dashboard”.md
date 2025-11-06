@@ -13,7 +13,7 @@ Create a public-facing dashboard that visualizes pension data from PBGC to:
 
 🔧 Development Steps
 
-✅ 1. Choose Your Data Source
+✅ 1. Choose the Data Source
 
 From PBGC’s portal, download:
 
@@ -22,7 +22,7 @@ From PBGC’s portal, download:
 • Plan terminations and insolvencies
 
 
-✅ 2. Design Your Dashboard
+✅ 2. Design the Dashboard
 
 Use tools like:
 
@@ -40,7 +40,7 @@ Use tools like:
 
 ✅ 4. Publish and Share
 
-• Host on GitHub or your own domain (e.g., adlinkejustice.com)
+• Host on GitHub or own domain (e.g., adlinkejustice.com)
 • Share with unions, advocacy groups, and pension watchdogs
 • Submit to PBGC as a public engagement tool
 
